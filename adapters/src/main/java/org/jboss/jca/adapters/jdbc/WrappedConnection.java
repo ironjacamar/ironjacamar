@@ -346,9 +346,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createStatement()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -381,9 +381,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createStatement(%s, %s)", 
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -418,9 +418,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createStatement(%s, %s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -466,9 +466,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareStatement(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, sql);
@@ -503,9 +503,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareStatement(%s, %s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -540,9 +540,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareStatement(%s, %s, %s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -577,9 +577,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareStatement(%s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -613,9 +613,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareStatement(%s, %s)"
                                 , jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -649,9 +649,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareStatement(%s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -697,9 +697,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareCall(%s)", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, sql);
 
@@ -731,9 +731,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareCall(%s, %s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -768,9 +768,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] prepareCall(%s, %s, %s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -805,9 +805,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] nativeSQL(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, sql);
@@ -886,9 +886,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] commit()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -915,9 +915,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] rollback()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -944,9 +944,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] rollback(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, savepoint);
@@ -974,9 +974,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getMetaData()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -1003,9 +1003,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] setCatalog(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, catalog);
@@ -1033,9 +1033,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getCatalog()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1117,9 +1117,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getWarnings()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1147,9 +1147,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] clearWarnings()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -1177,9 +1177,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getTypeMap()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -1207,9 +1207,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] setTypeMap(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, typeMap);
@@ -1237,9 +1237,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] setHoldability(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, holdability);
@@ -1267,9 +1267,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getHoldability()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -1296,9 +1296,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] setSavepoint()", jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
 
@@ -1325,9 +1325,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] setSavepoint(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, name);
@@ -1355,9 +1355,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] releaseSavepoint(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION, savepoint);
@@ -1386,9 +1386,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createArrayOf(%s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1417,9 +1417,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createBlob()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1447,9 +1447,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createClob()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1477,9 +1477,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createNClob()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1507,9 +1507,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createSQLXML()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1537,9 +1537,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] createStruct(%s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1568,9 +1568,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getClientInfo()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1598,9 +1598,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getClientInfo(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1662,9 +1662,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
             lock();
          try
          {
-            checkTransaction();
             try
             {
+               checkTransaction();
                if (spy)
                   spyLogger.debugf("%s [%s] setClientInfo(%s)",
                                    jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1719,9 +1719,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
             lock();
          try
          {
-            checkTransaction();
             try
             {
+               checkTransaction();
                if (spy)
                   spyLogger.debugf("%s [%s] setClientInfo(%s, %s)",
                                    jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1775,9 +1775,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] setSchema(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1806,9 +1806,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getSchema()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
@@ -1836,9 +1836,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] abort(%s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1867,9 +1867,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] setNetworkTimeout(%s, %s)",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION,
@@ -1898,9 +1898,9 @@ public abstract class WrappedConnection extends JBossWrapper implements Connecti
          lock();
       try
       {
-         checkTransaction();
          try
          {
+            checkTransaction();
             if (spy)
                spyLogger.debugf("%s [%s] getNetworkTimeout()",
                                 jndiName, Constants.SPY_LOGGER_PREFIX_CONNECTION);
